@@ -1,0 +1,11 @@
+@model Student
+@{ ViewData["Title"] = "Register"; }
+<h2>Student Registration</h2>
+<form asp-action="Create" method="post">
+  <div asp-validation-summary="All" style="color:red"></div>
+  <p>Name: <input asp-for="Name" /> <span asp-validation-for="Name" style="color:red"></span></p>
+  <p>Email: <input asp-for="Email" /> <span asp-validation-for="Email" style="color:red"></span></p>
+  <p>Course: <input asp-for="Course" /> <span asp-validation-for="Course" style="color:red"></span></p>
+  <p>Semester: <input asp-for="Semester" /> <span asp-validation-for="Semester" style="color:red"></span></p>
+  <button type="submit">Register</button>
+</form>

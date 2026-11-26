@@ -1,0 +1,13 @@
+@model List<Student>
+@{ ViewData["Title"] = "Student List"; }
+<h2>Student List</h2>
+<table border="1" cellpadding="5">
+  <tr><th>Id</th><th>Name</th><th>Course</th><th>Semester</th><th></th></tr>
+  @foreach (var s in Model)
+  {
+    <tr>
+      <td>@s.Id</td><td>@s.Name</td><td>@s.Course</td><td>@s.Semester</td>
+      <td><a asp-action="Details" asp-route-id="@s.Id">Details</a></td>
+    </tr>
+  }
+</table>

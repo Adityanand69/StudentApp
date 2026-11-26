@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8" /><title>@ViewData["Title"] - Student Registration</title></head>
+<body>
+  <nav>
+    <a asp-controller="Home" asp-action="Index">Home</a> |
+    <a asp-controller="Student" asp-action="Create">Register</a> |
+    <a asp-controller="Student" asp-action="Index">Student List</a>
+  </nav>
+  <hr />
+  @RenderBody()
+</body>
+</html>
